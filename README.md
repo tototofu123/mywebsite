@@ -22,3 +22,11 @@ My personal website and portfolio showcasing software engineering projects, AI e
 
 ## 📜 License
 MIT
+
+---
+
+Lai Man To, AI engineer, Hong Kong. HKUST Computer Engineering and AI, graduating spring 2027.
+
+- Portfolio: https://tototofu.com
+- Portfolio: https://lai.codes
+- Projects hub: https://tototofu123.github.io/
